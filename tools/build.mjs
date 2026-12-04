@@ -7,8 +7,7 @@ import { fileURLToPath } from 'url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const EMAIL = 'info@gameslinkmy.com';
-const COMPANY = 'Games Link Sdn. Bhd.';
-const REG = '200501000422 (677467-M)';
+const COMPANY = 'Games Link';
 const YEAR = new Date().getFullYear();
 
 /* ------------------------------------------------------------------ icons */
@@ -141,7 +140,7 @@ function footer(p) {
     </div>
     <div class="footer__bigwrap"><div class="footer__big" aria-hidden="true">GAMES<span>LINK</span></div></div>
     <div class="footer__legal">
-      <span>&copy; ${YEAR} ${COMPANY}, company no. ${REG}. All rights reserved.</span>
+      <span>&copy; ${YEAR} ${COMPANY}. All rights reserved.</span>
       <nav class="footer__links" aria-label="Legal"><a href="${p}privacy.html">Privacy</a><a href="${p}terms.html">Terms</a><a href="${p}responsible-gaming.html">Responsible gaming</a></nav>
       <a class="footer__badge" href="${p}responsible-gaming.html"><b>18+</b> For business clients only. Play responsibly.</a>
     </div>
@@ -1026,9 +1025,9 @@ page('demo.html', 'Request a Demo | Games Link',
     </div>
   </section>`);
 
-page('privacy.html', 'Privacy Notice | Games Link', 'How Games Link Sdn. Bhd. handles personal data sent through its website.',
+page('privacy.html', 'Privacy Notice | Games Link', 'How Games Link handles personal data sent through its website.',
   (p) => `
-  ${pageHero(p, { trail: [['Privacy notice']], eyebrow: 'Legal', title: 'Privacy notice', lead: `${COMPANY}, company no. ${REG}, handles personal data in line with Malaysia's Personal Data Protection Act 2010.`, actions: '' })}
+  ${pageHero(p, { trail: [['Privacy notice']], eyebrow: 'Legal', title: 'Privacy notice', lead: `${COMPANY} handles personal data in line with Malaysia's Personal Data Protection Act 2010.`, actions: '' })}
   <section class="section" style="padding-top:0">
     <div class="wrap" style="max-width:820px">
       ${rowsx([
@@ -1041,9 +1040,9 @@ page('privacy.html', 'Privacy Notice | Games Link', 'How Games Link Sdn. Bhd. ha
   </section>`);
 
 
-page('terms.html', 'Terms of Use | Games Link', 'The terms that apply when you use the Games Link Sdn. Bhd. website.',
+page('terms.html', 'Terms of Use | Games Link', 'The terms that apply when you use the Games Link website.',
   (p) => `
-  ${pageHero(p, { trail: [['Terms of use']], eyebrow: 'Legal', title: 'Terms of use', lead: `These terms apply to your use of this website, run by ${COMPANY}, company no. ${REG}. By using the site you accept them.`, actions: '' })}
+  ${pageHero(p, { trail: [['Terms of use']], eyebrow: 'Legal', title: 'Terms of use', lead: `These terms apply to your use of this website, run by ${COMPANY}. By using the site you accept them.`, actions: '' })}
   <section class="section" style="padding-top:0">
     <div class="wrap" style="max-width:820px">
       ${rowsx([
