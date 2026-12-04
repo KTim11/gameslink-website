@@ -15,7 +15,6 @@ const YEAR = new Date().getFullYear();
 const ICONS = {
   arrow: '<path d="M5 12h14M13 6l6 6-6 6"/>',
   check: '<path d="M20 6 9 17l-5-5" stroke-width="2.4"/>',
-  plus: '<path d="M12 5v14M5 12h14"/>',
   chev: '<path d="m6 9 6 6 6-6"/>',
   code: '<path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/>',
   layers: '<path d="m12 2 10 5-10 5L2 7l10-5Z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/>',
@@ -177,13 +176,6 @@ function pageHero(p, { trail, eyebrow, title, lead, facts = [], actions, visual,
 }
 
 const sectionHead = (eyebrow, title, lead, id) => `<div class="head reveal"><span class="eyebrow">${eyebrow}</span><h2${id ? ` id="${id}"` : ''}>${title}</h2>${lead ? `<p>${lead}</p>` : ''}</div>`;
-
-const cardGrid = (cols, items) => `<div class="cards cards--${cols}">${items.map((c) => `
-  <${c.href ? `a href="${c.href}"` : 'article'} class="card reveal">
-    ${c.no ? `<span class="card__no">${c.no}</span>` : `<span class="card__ic">${ic(c.icon)}</span>`}
-    <h3>${c.title}</h3><p>${c.text}</p>${c.list ? ticks(c.list, '') : ''}
-    ${c.href ? `<span class="card__more">${c.more || 'Learn more'} ${ic('arrow')}</span>` : ''}
-  </${c.href ? 'a' : 'article'}>`).join('')}</div>`;
 
 const faqBlock = (p, items, title = 'Frequently asked questions') => `
   <section class="section" aria-labelledby="faq-h">
