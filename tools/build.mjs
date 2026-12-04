@@ -133,7 +133,7 @@ function footer(p) {
     <div class="footer__grid">
       <div class="footer__about">
         <a class="logo" href="${p}index.html" aria-label="Games Link home">${logoSvg}<span>Games<em>Link</em></span></a>
-        <p>${COMPANY} builds and operates iGaming platform technology for licensed operators. B2B only: we do not offer gaming services to players.</p>
+        <p>We build and operate iGaming platform technology for licensed operators. B2B only: we do not offer gaming services to players.</p>
       </div>
       <div><h4>Solutions</h4><ul>${li(SOLUTIONS)}</ul></div>
       <div><h4>Platform</h4><ul>${li(PLATFORM)}</ul></div>
