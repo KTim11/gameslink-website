@@ -1,0 +1,9 @@
+# working data from the photo search tool, not part of the site
+.taste-skill/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+node_modules/
