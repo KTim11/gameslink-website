@@ -931,12 +931,6 @@ page('about.html', 'About Games Link | Platform Technology, Malaysia',
   'Games Link is a Malaysian company, incorporated in 2005, that builds and operates iGaming platform technology for licensed operators.',
   (p) => `
   ${pageHero(p, { trail: [['About']], eyebrow: 'About us', title: 'The team behind the platform.', visual: apacMap(), lead: `Games Link builds and operates iGaming platform technology for licensed operators across Asia-Pacific. We are a B2B company: we do not offer gaming to players.` })}
-  <section class="section" style="padding-top:0">
-    <div class="wrap"><div class="facts facts--2 reveal">
-      <div><small>Company</small><strong>Games Link</strong></div>
-      <div><small>Incorporated</small><strong>2005, Malaysia</strong></div>
-    </div></div>
-  </section>
   ${statement('We build the technology. <em>Operators</em> build the brands. That split is the whole company.', photo(p, 'laptop', '100vw', ' class="photoband__img"'))}
   <section class="section section--alt" aria-labelledby="teams-h">
     <div class="wrap">
