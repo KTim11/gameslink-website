@@ -140,7 +140,7 @@ function footer(p) {
     </div>
     <div class="footer__bigwrap"><div class="footer__big" aria-hidden="true">GAMES<span>LINK</span></div></div>
     <div class="footer__legal">
-      <span>&copy; ${YEAR} ${COMPANY}. All rights reserved.</span>
+      <span>&copy; ${YEAR} Games Link Sdn. Bhd., company no. 200501000422 (677467-M). All rights reserved.</span>
       <nav class="footer__links" aria-label="Legal"><a href="${p}privacy.html">Privacy</a><a href="${p}terms.html">Terms</a><a href="${p}responsible-gaming.html">Responsible gaming</a></nav>
       <a class="footer__badge" href="${p}responsible-gaming.html"><b>18+</b> For business clients only. Play responsibly.</a>
     </div>
