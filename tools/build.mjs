@@ -970,7 +970,6 @@ const consent = (p) => `<div class="full"><label class="check"><input type="chec
 const channels = `<div class="channels">
   <a class="channel" href="mailto:${EMAIL}"><span class="channel__icon">${ic('mail')}</span><span><small>Sales &amp; general enquiries</small><strong>${EMAIL}</strong></span></a>
   <div class="channel"><span class="channel__icon">${ic('clock')}</span><span><small>Response time</small><strong>Within one business day</strong></span></div>
-  <div class="channel"><span class="channel__icon">${ic('building')}</span><span><small>Company</small><strong>${COMPANY}, Malaysia</strong></span></div>
 </div>`;
 
 page('contact.html', 'Contact Games Link | Sales & Support',
