@@ -1167,3 +1167,4 @@ img[src*="f62209000"].photoband__img { filter: brightness(.38) grayscale(1); }
 /* background photos stay still */
 .photoband__img, .photoband:hover .photoband__img { transition: none !important; transform: none !important; }
 .photoband img[src*="f176163288"].photoband__img, .photoband:hover img[src*="f176163288"].photoband__img { transform: scaleX(-1) !important; }
+@media (min-width: 761px) { .facts--2 { grid-template-columns: repeat(2, 1fr); } }

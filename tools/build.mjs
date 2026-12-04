@@ -933,9 +933,8 @@ page('about.html', 'About Games Link | Platform Technology, Malaysia',
   (p) => `
   ${pageHero(p, { trail: [['About']], eyebrow: 'About us', title: 'The team behind the platform.', visual: apacMap(), lead: `${COMPANY} builds and operates iGaming platform technology for licensed operators across Asia-Pacific. We are a B2B company: we do not offer gaming to players.` })}
   <section class="section" style="padding-top:0">
-    <div class="wrap"><div class="facts reveal">
+    <div class="wrap"><div class="facts facts--2 reveal">
       <div><small>Registered name</small><strong>${COMPANY}</strong></div>
-      <div><small>Company no.</small><strong>${REG}</strong></div>
       <div><small>Incorporated</small><strong>2005, Malaysia</strong></div>
     </div></div>
   </section>
